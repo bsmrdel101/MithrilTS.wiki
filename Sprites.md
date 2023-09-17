@@ -11,6 +11,10 @@ sprite.draw();
 
 ***
 
+All empty shape sprites have the following methods and properties:
+- `rotate(angle)`
+- `outline = true | false`
+
 # Box
 ```js
 // Create box data
