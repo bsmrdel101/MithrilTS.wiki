@@ -1,5 +1,41 @@
-You can create different shapes and images in the game world, but they won't interact with the world without being turned into a GameObject.
+You can create different shapes and images in the game world, but they won't interact with the world without being turned into a GameObject. You can call the draw method on a sprite to render it on screen.
 
-- s 
-- s 
-# ssadasas
+# Image
+```js
+// Create image data
+const sprite = Image(url, position, scale);
+
+// Draw the sprite
+sprite.draw();
+```
+
+***
+
+# Box
+```js
+// Create box data
+const sprite = Box(position, scale);
+
+// Draw the sprite
+sprite.draw();
+```
+
+# Circle
+```js
+// Create circle data
+const sprite = Circle(position, radius, startAngle);
+
+// Draw the sprite
+sprite.draw();
+```
+
+# Triangle
+```js
+// Create triangle data
+const sprite = Triangle(position, [point1, poin2, point3]);
+// Or don't include the array of triangle points to generate a default equilateral triangle.
+const sprite = Triangle(position);
+
+// Draw the sprite
+sprite.draw();
+```
