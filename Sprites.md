@@ -16,7 +16,9 @@ const sprite = Image(url, position, scale);
 
 All empty shape sprites have the following methods and properties:
 - `rotate(angle)`
-- `outline` *boolean*
+- `scale(number)`
+- `filled` *boolean*
+- `border` *Border*
 
 # Box
 ```js
