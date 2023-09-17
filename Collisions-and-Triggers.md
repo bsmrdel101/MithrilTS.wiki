@@ -17,4 +17,10 @@ There's multiple types of colliders:
 
 # Triggers
 
-Triggers will invoke the `onTrigger()` callback when triggered.
+Triggers still use the `collider` property on a GameObject, and can be edited the same way. You can turn a collider into a trigger by setting the `canTrigger` property to true, which will override the collider. They will invoke the `onTrigger()` callback when triggered. Triggers will not stop the player from colliding and instead just run the callback function.
+
+```js
+const player = GameObject(Box(position, scale, color));
+
+player.collider.scale = { x: 4, y: 4 };
+```
