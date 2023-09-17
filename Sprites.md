@@ -8,6 +8,7 @@ render(() => {
 };
 
 // Create image data
+// The url can be a image address or a path to an image in the public directory
 const sprite = Image(url, position, scale);
 ```
 
