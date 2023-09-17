@@ -29,3 +29,5 @@ const player = GameObject(Image(url, position, scale));
 - `draw()`
 - `destroy()`
 - `onClick()`
+- `onCollision(GameObject)`
+- `onTrigger(GameObject)`
