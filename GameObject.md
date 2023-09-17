@@ -1,8 +1,15 @@
 You can turn any sprite into a GameObject, which will give it physics and more methods/properties.
-Most of the sprite's methods are able to be called on the GameObject, such as the draw method.
+Most of the sprite's methods are able to be called on the GameObject, such as rotate.
 
 ```js
-const player = Image(url, position, scale);
+const playerSprite = Image(url, position, scale);
 
-GameObject(player).draw();
+const player = GameObject(playerSprite);
 ```
+or the shorthand version
+```js
+const player = GameObject(Image(url, position, scale));
+```
+
+# GameObject Properties
+
