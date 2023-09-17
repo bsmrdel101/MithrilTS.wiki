@@ -1,2 +1,1 @@
-
-***
+UI is a display of text and images that exist separately from the game world.
