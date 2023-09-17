@@ -52,7 +52,7 @@ sprite.draw();
 # Polygon
 ```js
 // Create polygon data
-const sprite = Line([{startCoord, endCoord}, {startCoord, endCoord}, {startCoord, endCoord}], thickness, color);
+const sprite = Polygon([{startCoord, endCoord}, {startCoord, endCoord}, {startCoord, endCoord}], thickness, color);
 
 // Draw the sprite
 sprite.draw();
