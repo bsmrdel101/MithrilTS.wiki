@@ -22,6 +22,7 @@ const player = GameObject(Image(url, position, scale));
 - `canCollide` *boolean*
 - `weight` *number*
 - `velocity` *Coord*
+- `collider` *Collider*
 
 # GameObject Methods
 - `draw()`
