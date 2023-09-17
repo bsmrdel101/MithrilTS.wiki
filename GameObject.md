@@ -17,6 +17,8 @@ const player = GameObject(Image(url, position, scale));
 ```
 
 # GameObject Properties
+- `sprite` *Sprite*
 - `hasGravity` *boolean*
 - `canCollide` *boolean*
 - `weight` *number*
+- `velocity` *Coord*
