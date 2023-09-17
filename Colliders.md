@@ -7,3 +7,8 @@ const player = GameObject(Box(position, scale, color));
 // You can edit the collider property on a GameObject
 player.collider.scale = { x: 4, y: 4 };
 ```
+
+There's multiple types of colliders:
+- *ColliderBox*
+- *ColliderCir*
+- *ColliderPoly*
