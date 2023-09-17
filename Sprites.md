@@ -32,7 +32,7 @@ sprite.draw();
 # Triangle
 ```js
 // Create triangle data
-const sprite = Triangle(position, [point1, poin2, point3]);
+const sprite = Triangle(position, [coord1, coord2, coord3]);
 // Or don't include the array of triangle points to generate a default equilateral triangle.
 const sprite = Triangle(position);
 
