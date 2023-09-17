@@ -1,0 +1,1 @@
+Can be attached to a GameObject to detect a collision with another collider.
