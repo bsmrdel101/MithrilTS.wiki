@@ -17,4 +17,6 @@ const player = GameObject(Image(url, position, scale));
 ```
 
 # GameObject Properties
-
+- `hasGravity` *boolean*
+- `canCollide` *boolean*
+- `weight` *number*
