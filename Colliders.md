@@ -3,4 +3,7 @@ By default GameObjects have a collider on them and `canCollide` is set to true. 
 
 ```js
 const player = GameObject(Box(position, scale, color));
+
+// You can edit the collider property on a GameObject
+player.collider.scale = { x: 4, y: 4 };
 ```
