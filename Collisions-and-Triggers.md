@@ -11,9 +11,9 @@ player.collider.scale = { x: 4, y: 4 };
 ```
 
 There's multiple types of colliders:
-- *ColliderBox*
-- *ColliderCir*
-- *ColliderPoly*
+- *BoxCol*
+- *CirCol*
+- *PolyCol*
 
 # Triggers
 
