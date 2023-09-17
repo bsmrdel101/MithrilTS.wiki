@@ -1,7 +1,7 @@
 # Colliders
 
 Can be attached to a GameObject to detect a collision with another collider.
-By default GameObjects have a collider on them and `canCollide` is set to true. The collider dimensions are automatically set, but can be changed.
+By default GameObjects have a collider on them and `canCollide` is set to true. The collider dimensions are automatically set, but can be changed. Colliders will invoke the `onCollision()` callback when colliding.
 
 ```js
 const player = GameObject(Box(position, scale, color));
@@ -17,3 +17,4 @@ There's multiple types of colliders:
 
 # Triggers
 
+Triggers will invoke the `onTrigger()` callback when triggered.
