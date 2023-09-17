@@ -22,5 +22,6 @@ Triggers still use the `collider` property on a GameObject, and can be edited th
 ```js
 const player = GameObject(Box(position, scale, color));
 
+// Can be edited the same way
 player.collider.scale = { x: 4, y: 4 };
 ```
