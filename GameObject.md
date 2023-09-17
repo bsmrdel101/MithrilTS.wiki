@@ -20,7 +20,7 @@ const player = GameObject(Image(url, position, scale));
 - `sprite` *Sprite*
 - `hasGravity` *boolean*
 - `canCollide` *boolean*
-- `canTrigger` *boolean*
+- `canTrigger` *boolean* (overrides canCollide)
 - `weight` *number*
 - `velocity` *Coord*
 - `collider` *ColliderBox* | *ColliderCir* | *ColliderPoly*
