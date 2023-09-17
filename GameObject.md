@@ -11,7 +11,7 @@ const playerSprite = Image(url, position, scale);
 
 const player = GameObject(playerSprite);
 ```
-or the shorthand version
+GameObject initialization shorthand
 ```js
 const player = GameObject(Image(url, position, scale));
 ```
