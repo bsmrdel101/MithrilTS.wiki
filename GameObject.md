@@ -26,3 +26,4 @@ const player = GameObject(Image(url, position, scale));
 # GameObject Methods
 - `draw()`
 - `destroy()`
+- `onClick()`
