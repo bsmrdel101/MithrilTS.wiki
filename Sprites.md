@@ -15,7 +15,7 @@ const sprite = Image(url, position, scale);
 
 All empty shape sprites have the following methods and properties:
 - `rotate(angle)`
-- `outline = true | false`
+- `outline` *boolean*
 
 # Box
 ```js
