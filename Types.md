@@ -1,5 +1,5 @@
 ## Vec
-```ts
+```js
 {
   x: number
   y: number
