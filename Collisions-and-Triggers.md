@@ -5,7 +5,7 @@
 ### Properties
 | Name    | Type |
 | -------- | ------- |
-| OnCollisionEnter | (col: CollisionEvent) => void |
+| onCollisionEnter() | (col: CollisionEvent) => void |
 
 
 ## CircleCol
