@@ -1,5 +1,5 @@
 ## Vec
-```js
+```json
 {
   x: number
   y: number
