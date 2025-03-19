@@ -10,7 +10,7 @@
 | scale | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
 | isActive | boolean |
 | isTrigger | boolean |
-| parent | [GameObject](https://github.com/bsmrdel101/MithrilTS/wiki/Types#gameobject) |
+| parent | [GameObject](https://github.com/bsmrdel101/MithrilTS/wiki/GameObject) |
 | setActive() | (value: boolean) => void |
 | onCollisionEnter() | (col: [CollisionEvent](https://github.com/bsmrdel101/MithrilTS/wiki/Types#gameobject)) => collisionevent |
 | onCollisionExit() | (col: [CollisionEvent](https://github.com/bsmrdel101/MithrilTS/wiki/Types#gameobject)) => collisionevent |
