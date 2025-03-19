@@ -5,15 +5,15 @@
 ### Properties
 | Name | Type |
 | -------- | ------- |
-| pos | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Collisions-and-Triggers/_edit) |
-| rot | Vec |
-| scale | Vec |
+| pos | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
+| rot | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
+| scale | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
 | isActive | boolean |
 | isTrigger | boolean |
-| parent | GameObject |
+| parent | [GameObject](https://github.com/bsmrdel101/MithrilTS/wiki/Types#gameobject) |
 | setActive() | (value: boolean) => void |
-| onCollisionEnter() | (col: CollisionEvent) => void |
-| onCollisionExit() | (col: CollisionEvent) => void |
+| onCollisionEnter() | (col: [CollisionEvent](https://github.com/bsmrdel101/MithrilTS/wiki/Types#gameobject)) => collisionevent |
+| onCollisionExit() | (col: [CollisionEvent](https://github.com/bsmrdel101/MithrilTS/wiki/Types#gameobject)) => collisionevent |
 
 
 ## CircleCol
