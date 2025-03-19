@@ -5,7 +5,7 @@
 ### Properties
 | Name | Type |
 | -------- | ------- |
-| pos | Vec |
+| pos | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Collisions-and-Triggers/_edit) |
 | rot | Vec |
 | scale | Vec |
 | isActive | boolean |
