@@ -1,5 +1,5 @@
 ## Vec
-```json
+```yaml
 {
   x: number
   y: number
