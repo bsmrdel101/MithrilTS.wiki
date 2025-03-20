@@ -6,3 +6,7 @@
   z: number
 }
 ```
+## Colider
+```yaml
+BoxCol | CircleCol
+```
