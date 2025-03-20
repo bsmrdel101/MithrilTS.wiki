@@ -6,7 +6,7 @@
   z: number
 }
 ```
-## Colider
+## Collider
 ```yaml
 BoxCol | CircleCol
 ```
