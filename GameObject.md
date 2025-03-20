@@ -9,4 +9,4 @@
 | colider | [Colider](https://github.com/bsmrdel101/MithrilTS/wiki/Types#colider) |
 | setActive() | (value: boolean) => void |
 | render() | () => void |
-| setCollider | (col: 'Box' "|" 'Circle' | [Colider](https://github.com/bsmrdel101/MithrilTS/wiki/Types#colider)) => void |
+| setCollider | (col: 'Box' \| 'Circle' \| [Colider](https://github.com/bsmrdel101/MithrilTS/wiki/Types#colider)) => void |
