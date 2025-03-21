@@ -6,7 +6,7 @@
 | Name | Type |
 | -------- | ------- |
 | pos | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
-| rot | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
+| rot | number |
 | scale | [Vec](https://github.com/bsmrdel101/MithrilTS/wiki/Types#vec) |
 | isActive | boolean |
 | isTrigger | boolean |
